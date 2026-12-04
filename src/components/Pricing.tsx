@@ -1,6 +1,6 @@
 const plans = [
-  { name: 'Sprout', price: 25, description: 'One small plant every month.', featured: false },
-  { name: 'Bloom', price: 50, description: 'Two medium plants and a pot every month.', featured: true },
+  { name: 'Sprout', price: 30, description: 'One small plant every month.', featured: false },
+  { name: 'Bloom', price: 55, description: 'Two medium plants and a pot every month.', featured: true },
   { name: 'Jungle', price: 70, description: 'Three statement plants and priority care chat.', featured: false },
 ]
 
